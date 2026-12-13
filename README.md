@@ -70,9 +70,8 @@ Python, PyTorch, WavLM, HiFi-GAN, SpeechBrain, ECAPA-TDNN, Whisper, LibriSpeech,
 
 ## Project Contributors
 
-- Akriti Jain
 - Muskan
-- Hanima
+- Akriti Jain
 
 ## References
 
